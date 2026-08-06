@@ -1,0 +1,47 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Leader_LD43DMS_Custom
+#
+name: Vol_Down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 0F 00 00 00
+#
+name: Home
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 11 00 00 00
+#
+name: Up
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 19 00 00 00
+#
+name: Down
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 1A 00 00 00
+#
+name: YouTube_Caption
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 41 00 00 00
+#
+name: Back
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 43 00 00 00
+#
+name: Power_Off
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 10 00 00 00
+#
