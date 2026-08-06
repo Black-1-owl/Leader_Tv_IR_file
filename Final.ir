@@ -1,0 +1,389 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Leader_LD43DMS_IR_Hunter_REMAINING_C0_FF
+#
+name: TEST_C0
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: C0 00 00 00
+#
+name: TEST_C1
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: C1 00 00 00
+#
+name: TEST_C2
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: C2 00 00 00
+#
+name: TEST_C3
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: C3 00 00 00
+#
+name: TEST_C4
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: C4 00 00 00
+#
+name: TEST_C5
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: C5 00 00 00
+#
+name: TEST_C6
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: C6 00 00 00
+#
+name: TEST_C7
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: C7 00 00 00
+#
+name: TEST_C8
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: C8 00 00 00
+#
+name: TEST_C9
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: C9 00 00 00
+#
+name: TEST_CA
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: CA 00 00 00
+#
+name: TEST_CB
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: CB 00 00 00
+#
+name: TEST_CC
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: CC 00 00 00
+#
+name: TEST_CD
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: CD 00 00 00
+#
+name: TEST_CE
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: CE 00 00 00
+#
+name: TEST_CF
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: CF 00 00 00
+#
+name: TEST_D0
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: D0 00 00 00
+#
+name: TEST_D1
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: D1 00 00 00
+#
+name: TEST_D2
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: D2 00 00 00
+#
+name: TEST_D3
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: D3 00 00 00
+#
+name: TEST_D4
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: D4 00 00 00
+#
+name: TEST_D5
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: D5 00 00 00
+#
+name: TEST_D6
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: D6 00 00 00
+#
+name: TEST_D7
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: D7 00 00 00
+#
+name: TEST_D8
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: D8 00 00 00
+#
+name: TEST_D9
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: D9 00 00 00
+#
+name: TEST_DA
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: DA 00 00 00
+#
+name: TEST_DB
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: DB 00 00 00
+#
+name: TEST_DC
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: DC 00 00 00
+#
+name: TEST_DD
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: DD 00 00 00
+#
+name: TEST_DE
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: DE 00 00 00
+#
+name: TEST_DF
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: DF 00 00 00
+#
+name: TEST_E0
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: E0 00 00 00
+#
+name: TEST_E1
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: E1 00 00 00
+#
+name: TEST_E2
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: E2 00 00 00
+#
+name: TEST_E3
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: E3 00 00 00
+#
+name: TEST_E4
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: E4 00 00 00
+#
+name: TEST_E5
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: E5 00 00 00
+#
+name: TEST_E6
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: E6 00 00 00
+#
+name: TEST_E7
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: E7 00 00 00
+#
+name: TEST_E8
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: E8 00 00 00
+#
+name: TEST_E9
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: E9 00 00 00
+#
+name: TEST_EA
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: EA 00 00 00
+#
+name: TEST_EB
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: EB 00 00 00
+#
+name: TEST_EC
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: EC 00 00 00
+#
+name: TEST_ED
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: ED 00 00 00
+#
+name: TEST_EE
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: EE 00 00 00
+#
+name: TEST_EF
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: EF 00 00 00
+#
+name: TEST_F0
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: F0 00 00 00
+#
+name: TEST_F1
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: F1 00 00 00
+#
+name: TEST_F2
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: F2 00 00 00
+#
+name: TEST_F3
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: F3 00 00 00
+#
+name: TEST_F4
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: F4 00 00 00
+#
+name: TEST_F5
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: F5 00 00 00
+#
+name: TEST_F6
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: F6 00 00 00
+#
+name: TEST_F7
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: F7 00 00 00
+#
+name: TEST_F8
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: F8 00 00 00
+#
+name: TEST_F9
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: F9 00 00 00
+#
+name: TEST_FA
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: FA 00 00 00
+#
+name: TEST_FB
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: FB 00 00 00
+#
+name: TEST_FC
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: FC 00 00 00
+#
+name: TEST_FD
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: FD 00 00 00
+#
+name: TEST_FE
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: FE 00 00 00
+#
+name: TEST_FF
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: FF 00 00 00
+#
