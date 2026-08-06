@@ -1,0 +1,197 @@
+Filetype: IR signals file
+Version: 1
+#
+name: Leader_LD43DMS_IR_Hunter_Batch_4
+#
+name: TEST_60
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 60 00 00 00
+#
+name: TEST_61
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 61 00 00 00
+#
+name: TEST_62
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 62 00 00 00
+#
+name: TEST_63
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 63 00 00 00
+#
+name: TEST_64
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 64 00 00 00
+#
+name: TEST_65
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 65 00 00 00
+#
+name: TEST_66
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 66 00 00 00
+#
+name: TEST_67
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 67 00 00 00
+#
+name: TEST_68
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 68 00 00 00
+#
+name: TEST_69
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 69 00 00 00
+#
+name: TEST_6A
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 6A 00 00 00
+#
+name: TEST_6B
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 6B 00 00 00
+#
+name: TEST_6C
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 6C 00 00 00
+#
+name: TEST_6D
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 6D 00 00 00
+#
+name: TEST_6E
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 6E 00 00 00
+#
+name: TEST_6F
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 6F 00 00 00
+#
+name: TEST_70
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 70 00 00 00
+#
+name: TEST_71
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 71 00 00 00
+#
+name: TEST_72
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 72 00 00 00
+#
+name: TEST_73
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 73 00 00 00
+#
+name: TEST_74
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 74 00 00 00
+#
+name: TEST_75
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 75 00 00 00
+#
+name: TEST_76
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 76 00 00 00
+#
+name: TEST_77
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 77 00 00 00
+#
+name: TEST_78
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 78 00 00 00
+#
+name: TEST_79
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 79 00 00 00
+#
+name: TEST_7A
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 7A 00 00 00
+#
+name: TEST_7B
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 7B 00 00 00
+#
+name: TEST_7C
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 7C 00 00 00
+#
+name: TEST_7D
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 7D 00 00 00
+#
+name: TEST_7E
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 7E 00 00 00
+#
+name: TEST_7F
+type: parsed
+protocol: NEC
+address: 01 00 00 00
+command: 7F 00 00 00
+#
